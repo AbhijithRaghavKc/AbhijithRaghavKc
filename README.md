@@ -56,5 +56,5 @@ Key areas:
 
 🤝 Connect With Me
 
-* LinkedIn: Add your LinkedIn profile URL
+* LinkedIn: https://www.linkedin.com/in/abhijith-k-c-a35100215?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 * GitHub: AbhijithRaghavKc
